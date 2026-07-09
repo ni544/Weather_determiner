@@ -1,24 +1,67 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <title>InfoDash</title>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Weather Dashboard</title>
+
     <link rel="stylesheet" href="style.css">
+
 </head>
+
 <body>
+
     <div class="container">
-        <h1>InfoDash</h1>
+
+        <h1>🌤 AI Weather Dashboard</h1>
 
         <div class="search-box">
-            <input type="text" id="city" placeholder="Enter city">
-            <button onclick="getWeather()">Search</button>
+
+            <input
+                type="text"
+                id="city"
+                placeholder="Enter City Name">
+
+            <button onclick="getWeather()">
+                Search
+            </button>
+
         </div>
 
         <div class="dashboard">
-            <div class="weather-card" id="weather"></div>
-            <div class="news-card" id="news"></div>
+
+            <div
+                class="weather-card"
+                id="weather">
+
+                <h2>Weather Information</h2>
+
+                <p>Search any city...</p>
+
+            </div>
+
+            <div
+                class="news-card"
+                id="news">
+
+                <h2>🤖 AI Weather Assistant</h2>
+
+                <p>
+                    AI summary will appear here...
+                </p>
+
+            </div>
+
         </div>
+
     </div>
 
     <script src="script.js"></script>
+
 </body>
+
 </html>
+
